@@ -1,1 +1,1 @@
-FROM devatherock/velocity-template-tester:2.1.1
+FROM devatherock/velocity-template-tester:2.2.0
