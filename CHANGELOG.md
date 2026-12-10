@@ -13,6 +13,7 @@
 - chore(deps): update devatherock/velocity-template-tester docker tag to v2.2.0
 - chore(deps): update dependency @playwright/test to v1.65.2
 - chore(deps): update kotlinversion to v2.5.0
+- Upgraded micronaut application gradle plugin to `4.5.5`
 
 ## [2.2.0] - 2026-09-08
 ### Added
