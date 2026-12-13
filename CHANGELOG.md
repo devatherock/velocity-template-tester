@@ -17,6 +17,7 @@
 - chore(deps): update dependency @types/node to v22.20.8
 - chore(deps): update gradle to v8.14.9
 - chore(deps): update plugin com.diffplug.spotless to v7.2.1
+- chore(deps): update plugin io.micronaut.application to v4.6.2
 
 ## [2.2.0] - 2026-09-08
 ### Added
