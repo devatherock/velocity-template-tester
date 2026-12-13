@@ -15,6 +15,7 @@
 - chore(deps): update kotlinversion to v2.5.0
 - Upgraded micronaut application gradle plugin to `4.5.5`
 - chore(deps): update dependency @types/node to v22.20.8
+- chore(deps): update gradle to v8.14.9
 
 ## [2.2.0] - 2026-09-08
 ### Added
