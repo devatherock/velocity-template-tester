@@ -20,6 +20,7 @@
 - chore(deps): update plugin io.micronaut.application to v4.6.2
 - chore(deps): update plugin org.sonarqube to v6.3.1.5724
 - fix(deps): update dependency org.apache.velocity:velocity-engine-core to v2.5
+- chore(deps): update dependency @playwright/test to v1.66.1
 
 ## [2.2.0] - 2026-09-08
 ### Added
