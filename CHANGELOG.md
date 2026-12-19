@@ -4,16 +4,10 @@
 ### Changed
 - chore(deps): update plugin com.gradleup.shadow to v8.3.11
 - fix(deps): update dependency org.apache.groovy:groovy-json to v4.0.33
-- chore(deps): update dependency @playwright/test to v1.64.1
 - chore(deps): update cimg/openjdk docker tag to v21.0.13
 - chore(deps): update eclipse-temurin docker tag to v21.0.13_9-jre-jammy
-- chore(deps): update gradle to v8.14.8
-- chore(deps): update dependency @playwright/test to v1.65.1
-- chore(deps): update dependency @types/node to v22.20.7
 - chore(deps): update devatherock/velocity-template-tester docker tag to v2.2.0
-- chore(deps): update dependency @playwright/test to v1.65.2
 - chore(deps): update kotlinversion to v2.5.0
-- Upgraded micronaut application gradle plugin to `4.5.5`
 - chore(deps): update dependency @types/node to v22.20.8
 - chore(deps): update gradle to v8.14.9
 - chore(deps): update plugin com.diffplug.spotless to v7.2.1
@@ -21,6 +15,7 @@
 - chore(deps): update plugin org.sonarqube to v6.3.1.5724
 - fix(deps): update dependency org.apache.velocity:velocity-engine-core to v2.5
 - chore(deps): update dependency @playwright/test to v1.66.1
+- [#371](https://github.com/devatherock/velocity-template-tester/issues/371): Migrated from kapt to ksp
 
 ## [2.2.0] - 2026-09-08
 ### Added
