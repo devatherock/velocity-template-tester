@@ -16,6 +16,7 @@
 - fix(deps): update dependency org.apache.velocity:velocity-engine-core to v2.5
 - chore(deps): update dependency @playwright/test to v1.66.1
 - [#371](https://github.com/devatherock/velocity-template-tester/issues/371): Migrated from kapt to ksp
+- fix(deps): update dependency ch.qos.logback:logback-classic to v1.6.10
 
 ## [2.2.0] - 2026-09-08
 ### Added
