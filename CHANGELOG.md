@@ -20,6 +20,7 @@
 - chore(deps): update plugin com.google.devtools.ksp to v2.3.16
 - fix(deps): update dependency com.fasterxml.jackson.module:jackson-module-kotlin to v2.23.1
 - fix(deps): update dependency org.jsoup:jsoup to v1.24.1
+- fix(deps): update dependency org.spockframework:spock-core to v2.5-groovy-6.0
 
 ## [2.2.0] - 2026-09-08
 ### Added
