@@ -74,11 +74,18 @@ allOpen {
     annotation("io.micronaut.aop.Around")
 }
 
+String javaVersion = '17'
 compileKotlin {
     kotlinOptions {
         // Will retain parameter names for Java reflection
         javaParameters = true
+        jvmTarget = javaVersion
     }
+}
+
+java {
+    sourceCompatibility = JavaVersion.toVersion(javaVersion)
+    targetCompatibility = JavaVersion.toVersion(javaVersion)
 }
 
 shadowJar {
