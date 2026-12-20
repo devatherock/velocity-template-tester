@@ -23,6 +23,7 @@
 - chore(deps): update cimg/openjdk docker tag to v25
 - chore(deps): update dependency @types/node to v26
 - chore(deps): update eclipse-temurin docker tag to v25
+- chore(deps): update gradle to v9
 
 ## [2.2.0] - 2026-09-08
 ### Added
