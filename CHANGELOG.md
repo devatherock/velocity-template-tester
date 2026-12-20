@@ -4,7 +4,6 @@
 ### Changed
 - chore(deps): update plugin com.gradleup.shadow to v8.3.11
 - fix(deps): update dependency org.apache.groovy:groovy-json to v4.0.33
-- chore(deps): update cimg/openjdk docker tag to v21.0.13
 - chore(deps): update eclipse-temurin docker tag to v21.0.13_9-jre-jammy
 - chore(deps): update devatherock/velocity-template-tester docker tag to v2.2.0
 - chore(deps): update kotlinversion to v2.5.0

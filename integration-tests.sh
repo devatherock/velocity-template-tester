@@ -1,7 +1,8 @@
 #!/bin/bash
 
 docker_tag=$1
-additional_gradle_args=$2
+shift # Discards $1; the rest shift down by 1
+additional_gradle_args="$*" # Joins everything from the original $2 onward into one string, as gradle args can contain spaces
 log_files=('logback-json.xml' 'https://raw.githubusercontent.com/devatherock/velocity-template-tester/master/src/main/resources/logback.xml')
 
 set -e
