@@ -21,6 +21,7 @@
 - fix(deps): update dependency com.fasterxml.jackson.module:jackson-module-kotlin to v2.23.1
 - fix(deps): update dependency org.jsoup:jsoup to v1.24.1
 - fix(deps): update dependency org.spockframework:spock-core to v2.5-groovy-6.0
+- chore(deps): update cimg/openjdk docker tag to v25
 
 ## [2.2.0] - 2026-09-08
 ### Added
