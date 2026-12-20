@@ -6,8 +6,19 @@ services:
     network_mode: "host"
     environment:
       JAVA_OPTS: ${JAVA_OPTS:--Xmx640m}
+
+  health:
+    image: alpine:3.25.1
+    network_mode: "host"
+    depends_on:
+      - velocity-template-tester
     healthcheck:
-      test: ["CMD", "curl", "-f", "http://localhost:8080/health"]
+      test: ["CMD", "wget", "-q", "-O", "-", "http://localhost:8080/health"]
       interval: 2s
       timeout: 60s
       retries: 30
+    command: |
+      sh -c '
+        wget -q -O - http://localhost:8080/health
+        sleep 120
+      '
