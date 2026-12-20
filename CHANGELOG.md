@@ -22,6 +22,7 @@
 - fix(deps): update dependency org.spockframework:spock-core to v2.5-groovy-6.0
 - chore(deps): update cimg/openjdk docker tag to v25
 - chore(deps): update dependency @types/node to v26
+- chore(deps): update eclipse-temurin docker tag to v25
 
 ## [2.2.0] - 2026-09-08
 ### Added
