@@ -4,7 +4,6 @@
 ### Changed
 - chore(deps): update plugin com.gradleup.shadow to v8.3.11
 - fix(deps): update dependency org.apache.groovy:groovy-json to v4.0.33
-- chore(deps): update eclipse-temurin docker tag to v21.0.13_9-jre-jammy
 - chore(deps): update devatherock/velocity-template-tester docker tag to v2.2.0
 - chore(deps): update kotlinversion to v2.5.0
 - chore(deps): update dependency @types/node to v22.20.8
@@ -18,12 +17,12 @@
 - fix(deps): update dependency ch.qos.logback:logback-classic to v1.6.10
 - chore(deps): update plugin com.google.devtools.ksp to v2.3.16
 - fix(deps): update dependency com.fasterxml.jackson.module:jackson-module-kotlin to v2.23.1
-- fix(deps): update dependency org.jsoup:jsoup to v1.24.1
 - fix(deps): update dependency org.spockframework:spock-core to v2.5-groovy-6.0
 - chore(deps): update cimg/openjdk docker tag to v25
 - chore(deps): update dependency @types/node to v26
 - chore(deps): update eclipse-temurin docker tag to v25
 - chore(deps): update gradle to v9
+- Upgraded micronaut platform to `4.10.26`
 
 ## [2.2.0] - 2026-09-08
 ### Added

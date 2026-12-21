@@ -17,18 +17,6 @@ repositories {
     mavenCentral()
 }
 
-configurations {
-    // for dependencies that are needed for development only
-    developmentOnly
-
-    // Force dependency versions to use dependencies without vulnerabilities
-    all {
-        resolutionStrategy {
-            force 'org.jsoup:jsoup:1.24.1'
-        }
-    }
-}
-
 dependencies {
     ksp "io.micronaut.openapi:micronaut-openapi"
     ksp "io.micronaut.validation:micronaut-validation-processor"
