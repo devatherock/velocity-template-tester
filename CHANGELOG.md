@@ -9,6 +9,7 @@
 - chore(deps): update dependency @types/node to v22.20.8
 - chore(deps): update gradle to v8.14.9
 - chore(deps): update plugin com.diffplug.spotless to v7.2.1
+- chore(deps): update plugin io.micronaut.application to v4.6.2
 - chore(deps): update plugin org.sonarqube to v6.3.1.5724
 - fix(deps): update dependency org.apache.velocity:velocity-engine-core to v2.5
 - chore(deps): update dependency @playwright/test to v1.66.1
@@ -21,7 +22,6 @@
 - chore(deps): update dependency @types/node to v26
 - chore(deps): update eclipse-temurin docker tag to v25
 - chore(deps): update gradle to v9
-- Upgraded micronaut application plugin to `5.1.0`
 - Upgraded micronaut platform to `4.10.26`
 
 ## [2.2.0] - 2026-09-08
