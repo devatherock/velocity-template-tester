@@ -59,11 +59,11 @@ dependencies {
 
     testImplementation group: 'org.apache.groovy', name: 'groovy-json', version: '4.0.33'
     testImplementation group: 'org.spockframework', name: 'spock-core', version: '2.5-groovy-6.0'
+
+    testRuntimeOnly 'org.junit.platform:junit-platform-launcher'
 }
 
 test.classpath += configurations.developmentOnly
-
-mainClassName = "io.github.devatherock.velocity.tester.Application"
 
 tasks.withType(Test) {
     useJUnitPlatform()
@@ -81,6 +81,10 @@ compileKotlin {
         javaParameters = true
         jvmTarget = javaVersion
     }
+}
+
+application {
+    mainClass.set('io.github.devatherock.velocity.tester.Application')
 }
 
 java {
