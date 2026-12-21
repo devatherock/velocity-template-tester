@@ -4,13 +4,11 @@
 ### Changed
 - chore(deps): update plugin com.gradleup.shadow to v8.3.11
 - fix(deps): update dependency org.apache.groovy:groovy-json to v4.0.33
-- chore(deps): update eclipse-temurin docker tag to v21.0.13_9-jre-jammy
 - chore(deps): update devatherock/velocity-template-tester docker tag to v2.2.0
 - chore(deps): update kotlinversion to v2.5.0
 - chore(deps): update dependency @types/node to v22.20.8
 - chore(deps): update gradle to v8.14.9
 - chore(deps): update plugin com.diffplug.spotless to v7.2.1
-- chore(deps): update plugin io.micronaut.application to v4.6.2
 - chore(deps): update plugin org.sonarqube to v6.3.1.5724
 - fix(deps): update dependency org.apache.velocity:velocity-engine-core to v2.5
 - chore(deps): update dependency @playwright/test to v1.66.1
@@ -18,12 +16,13 @@
 - fix(deps): update dependency ch.qos.logback:logback-classic to v1.6.10
 - chore(deps): update plugin com.google.devtools.ksp to v2.3.16
 - fix(deps): update dependency com.fasterxml.jackson.module:jackson-module-kotlin to v2.23.1
-- fix(deps): update dependency org.jsoup:jsoup to v1.24.1
 - fix(deps): update dependency org.spockframework:spock-core to v2.5-groovy-6.0
 - chore(deps): update cimg/openjdk docker tag to v25
 - chore(deps): update dependency @types/node to v26
 - chore(deps): update eclipse-temurin docker tag to v25
 - chore(deps): update gradle to v9
+- Upgraded micronaut application plugin to `5.1.0`
+- Upgraded micronaut platform to `4.10.26`
 
 ## [2.2.0] - 2026-09-08
 ### Added

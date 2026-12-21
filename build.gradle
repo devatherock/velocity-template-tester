@@ -3,7 +3,7 @@ plugins {
     id "org.jetbrains.kotlin.plugin.allopen" version "${kotlinVersion}"
     id 'com.google.devtools.ksp' version '2.3.16'
     id "com.gradleup.shadow" version "8.3.11"
-    id 'io.micronaut.application' version '4.6.2'
+    id 'io.micronaut.application' version '5.1.0'
     id 'groovy'
     id 'jacoco'
     id 'org.sonarqube' version '6.3.1.5724'
@@ -15,18 +15,6 @@ group "io.github.devatherock"
 
 repositories {
     mavenCentral()
-}
-
-configurations {
-    // for dependencies that are needed for development only
-    developmentOnly
-
-    // Force dependency versions to use dependencies without vulnerabilities
-    all {
-        resolutionStrategy {
-            force 'org.jsoup:jsoup:1.24.1'
-        }
-    }
 }
 
 dependencies {
