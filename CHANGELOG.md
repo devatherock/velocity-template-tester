@@ -25,6 +25,7 @@
 - Upgraded micronaut platform to `4.10.26`
 - chore(deps): update plugin com.diffplug.spotless to v8
 - chore(deps): update plugin com.gradleup.shadow to v9
+- chore(deps): update plugin io.micronaut.application to v5
 
 ## [2.2.0] - 2026-09-08
 ### Added
