@@ -34,7 +34,7 @@ dependencies {
 
     implementation group: 'org.apache.velocity', name: 'velocity-engine-core', version: '2.5'
     implementation group: 'org.apache.velocity.tools', name: 'velocity-tools-generic', version: '3.1'
-    implementation group: 'net.logstash.logback', name: 'logstash-logback-encoder', version: '8.1'
+    implementation group: 'net.logstash.logback', name: 'logstash-logback-encoder', version: '9.0'
     implementation group: 'javax.inject', name: 'javax.inject', version: '1'
     implementation group: 'org.yaml', name: 'snakeyaml'
 
