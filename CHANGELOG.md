@@ -23,6 +23,7 @@
 - chore(deps): update eclipse-temurin docker tag to v25
 - chore(deps): update gradle to v9
 - Upgraded micronaut platform to `4.10.26`
+- chore(deps): update plugin com.diffplug.spotless to v8
 
 ## [2.2.0] - 2026-09-08
 ### Added
