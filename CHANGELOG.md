@@ -26,6 +26,7 @@
 - chore(deps): update plugin com.diffplug.spotless to v8
 - chore(deps): update plugin com.gradleup.shadow to v9
 - chore(deps): update plugin org.sonarqube to v7
+- fix(deps): update dependency net.logstash.logback:logstash-logback-encoder to v9
 
 ## [2.2.0] - 2026-09-08
 ### Added
